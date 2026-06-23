@@ -1,0 +1,5 @@
+20222,Rabeya Khan Tasnuva,null,BSC in CSE,62,3.92
+202226,Nusrat Jahan,null,BSc in CSE,65,3.95
+202224,Tasnuva Khan,null,BSc in CSE,67,3.0
+202225,Naima akter,null,BSc in CSE,62,3.88
+2022234,Nasrin Haque,null,BSc in CSE,62,0.0
